@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img">
+ <title>Kokoiko logo: an ink drop that is also a map pin</title>
+ <style>
+    :root{--red:#C8321E;--cream:#F4EDDC}
+    .bg{fill:var(--red)}.pin{fill:var(--cream)}.hole{fill:var(--red)}
+  </style>
+ <rect fill="#C8321E" class="bg" width="512" height="512" rx="112"/>
+ <g id="pin">
+  <path fill="#F4EDDC" class="pin" d="M256 408C200 344 144 296 144 216a112 112 0 0 1 224 0c0 80-56 128-112 192Z"/>
+  <circle fill="#C8321E" class="hole" cx="256" cy="216" r="40"/>
+ </g>
+ <circle id="drop" fill="#F4EDDC" class="pin" cx="256" cy="448" r="16"/>
+</svg>
